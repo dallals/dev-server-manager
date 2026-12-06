@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'" />
+  <title>DEV Server Manager</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="title-wrap">
+      <h1>DEV Server Manager</h1>
+      <p class="subtitle">Running development servers on this machine</p>
+    </div>
+    <div class="header-actions">
+      <label class="toggle">
+        <input type="checkbox" id="only-dev" checked />
+        <span>Only show dev servers</span>
+      </label>
+      <button id="refresh-btn" class="btn btn-secondary">Refresh</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="status" class="status hidden"></div>
+    <div id="server-list" class="server-list"></div>
+    <div id="empty" class="empty hidden">No running DEV servers found.</div>
+  </main>
+
+  <footer>
+    <span id="last-scan"></span>
+  </footer>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

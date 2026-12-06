@@ -1,0 +1,15 @@
+{
+  "name": "dev-server-manager",
+  "version": "1.0.0",
+  "description": "Desktop app to view and stop running DEV servers",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "pngjs": "^7.0.0"
+  }
+}
